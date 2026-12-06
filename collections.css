@@ -126,3 +126,10 @@
 .nightkub-brand-image{display:block;width:250px;height:auto;flex-shrink:0}
 .collection-page .story-mark .nightkub-brand-image{width:min(90%,400px)}
 @media(max-width:700px){.nightkub-brand-image{width:205px}.collection-page .product-signature{gap:12px}.collection-page .story-mark .nightkub-brand-image{width:min(90%,300px)}}
+
+/* A short product description clarifies each choice without adding clutter. */
+.offer-copy{display:block;flex:1;min-width:0}
+.offer-name{display:flex;align-items:center;min-height:38px}
+.offer-copy .offer-night-mark{width:min(100%,245px)}
+.offer-description{display:block;margin-top:12px;max-width:290px;font:400 12px/1.65 var(--font);color:#beb5c0}
+@media(max-width:700px){.offer-option{min-height:142px}.offer-copy .offer-night-mark{width:min(100%,225px)}.offer-name{min-height:32px}.offer-description{margin-top:9px;font-size:11px}}
