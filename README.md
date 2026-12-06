@@ -5,7 +5,7 @@ Dépôt : https://github.com/SAMIRCDDD/KUBIK
 
 ## Pages actives
 
-- `index.html` : présentation de KUBIK et découverte des deux solutions.
+- `index.html` : accueil épuré « Découvrez nos offres », accès NIGHTKUB et POWERKUB.
 - `nightkub.html` : produit NIGHTKUB, nouveau nom de l’offre pour les lieux de nuit.
 - `powerkub.html` : location de batteries POWERKUB, informations et visuels issus de la plaquette fournie.
 - `collections.css` : identité et mise en page des collections.
@@ -25,7 +25,7 @@ La vidéo sous l’ancien nom est remplacée par une image NIGHTKUB portant le n
 ## Contact et formulaire
 
 contact@kubikgroup.fr · +33 7 59 55 68 67
-Le lien WhatsApp Business et le Google Apps Script existants sont conservés. Le formulaire d’accueil propose la solution ; les formulaires produits la pré-sélectionnent. Le champ Message du Google Sheet contient NIGHTKUB ou POWERKUB et le type de lieu, sans changer le schéma du backend.
+Le lien WhatsApp Business et le Google Apps Script existants sont conservés. Les formulaires des pages produits pré-sélectionnent la solution. Le champ Message du Google Sheet contient NIGHTKUB ou POWERKUB et le type de lieu, sans changer le schéma du backend.
 
 ## Validation — 6 décembre 2026
 
