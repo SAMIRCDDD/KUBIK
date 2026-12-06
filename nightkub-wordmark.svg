@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 70" fill="none" stroke="#fff" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="butt"><title>NIGHTKUB</title><path transform="translate(0 0)" d="M6 62V8L64 62V8"/><path transform="translate(84 0)" d="M6 8V62"/><path transform="translate(110 0)" d="M62 9H15Q6 9 6 18V52Q6 61 15 61H62V36H37"/><path transform="translate(194 0)" d="M6 8V62M64 8V62M6 35H64"/><path transform="translate(278 0)" d="M4 9H66M35 9V62"/><path transform="translate(362 0)" d="M6 8V62M64 8L7 35L64 62"/><path transform="translate(446 0)" d="M6 8V52Q6 61 16 61H54Q64 61 64 52V8"/><path transform="translate(530 0)" d="M6 61V9H50Q63 9 63 22Q63 35 50 35H6M50 35Q65 35 65 48Q65 61 50 61H6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 931 88" fill="#fff" role="img" aria-labelledby="title">
+<title id="title">NIGHTKUB</title>
+<!-- Wide, filled geometric letterforms reconstructed from the original NIGHTBOX wordmark. -->
+<g transform="translate(-58 -50)" fill-rule="evenodd">
+<path d="M58 50H76L138 109V50H158V138H142L79 78V138H58Z"/>
+<path d="M180 50H201V138H180Z"/>
+<path d="M247 50H306Q329 50 332 72L310 77V67H245V121H310V105H276V89H332V115Q332 138 308 138H247Q222 138 222 115V73Q222 50 247 50Z"/>
+<path d="M357 50H379V85H440V50H462V138H440V102H379V138H357Z"/>
+<path d="M484 50H591V67H549V138H527V67H484Z"/>
+<path d="M613 50H635V85H645L684 50H714L663 93L720 138H689L645 102H635V138H613Z"/>
+<path d="M745 50H767V120H838V50H860V115Q860 138 836 138H769Q745 138 745 115Z"/>
+<path d="M882 50H962Q987 50 987 71V78Q987 89 969 94Q989 98 989 113V117Q989 138 963 138H882Z M904 66V85H954Q965 85 965 75Q965 66 954 66Z M904 101V122H956Q967 122 967 111Q967 101 956 101Z"/>
+</g></svg>

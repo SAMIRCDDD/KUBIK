@@ -121,3 +121,8 @@
 .offer-footer{padding:22px 5.2%;font-size:10px;letter-spacing:1px;color:#b8aeb7}
 @media(max-width:700px){.offer-gateway{background-image:linear-gradient(180deg,#000 0%,#030203 29%,#24131e 47%,#986b81 66%,#dcbfcd 83%,#f1ebdf 100%);background-attachment:scroll}.offer-header{height:80px;padding-inline:6%}.offer-contact{color:#f6f4f5}.offer-contact:hover{color:var(--pink)}.offer-picker{padding:35px 6% 65px;gap:34px}.offer-picker h1{font-size:clamp(37px,9.8vw,54px);letter-spacing:-1.6px}.offer-options{grid-template-columns:1fr;gap:14px}.offer-option{min-height:120px;padding:25px 24px;gap:18px}.offer-night-mark{width:min(75%,225px)}.offer-power-mark{font-size:25px}.offer-footer{padding:20px 6%;color:#33232d}}
 @media(prefers-reduced-motion:reduce){.offer-option,.offer-option>svg{transition:none}}
+
+/* One shared NIGHTKUB wordmark, with the original wide and bold proportions. */
+.nightkub-brand-image{display:block;width:250px;height:auto;flex-shrink:0}
+.collection-page .story-mark .nightkub-brand-image{width:min(90%,400px)}
+@media(max-width:700px){.nightkub-brand-image{width:205px}.collection-page .product-signature{gap:12px}.collection-page .story-mark .nightkub-brand-image{width:min(90%,300px)}}
