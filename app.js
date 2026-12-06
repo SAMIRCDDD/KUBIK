@@ -24,27 +24,31 @@ const projectEdit = document.querySelector('#project-edit');
 const projectResult = document.querySelector('#project-result');
 const projectStatus = document.querySelector('#project-status');
 const projectSubmit = projectForm.querySelector('[type="submit"]');
-const projectEndpoint = 'https://script.google.com/macros/s/AKfycbwSdlaoPNUjJy-9UMhTv8Cl19_hOUciCSbFvG9UZVupCWY5S44GF64upeUFmIgphSrY/exec';
+const projectEndpoint = '/api/contact';
 const productName = document.body.dataset.product || 'KUBIK';
 let projectSending = false;
 let downloadUrl;
-// Keep the existing Apps Script schema: hotel categories use its accepted
-// 'Autre lieu' value; their readable label and product are preserved in Message.
-function buildProjectRequest(values, venueLabel, productName) {
-  const {phone, product, ...requestValues} = values;
-  requestValues.message = [`Univers : ${productName}`, `Type de lieu : ${venueLabel}`, phone ? `Téléphone : ${phone}` : '', values.message].filter(Boolean).join('\n\n');
-  return requestValues;
+// Validate whitespace and international phone formatting before native validation.
+function validateProjectFields() {
+  for (const field of projectForm.querySelectorAll('input[required]')) {
+    field.setCustomValidity(field.value.trim() ? '' : 'Veuillez renseigner ce champ.');
+  }
+  const phone = projectForm.elements.phone;
+  const value = phone.value.trim();
+  phone.setCustomValidity(!value || (/^\+?[\d\s().-]+$/.test(value) && /^\d{7,15}$/.test(value.replace(/\D/g,''))) ? '' : 'Indiquez un numéro de téléphone valide, avec 7 à 15 chiffres.');
 }
+projectForm.addEventListener('input', validateProjectFields);
 projectForm.addEventListener('submit', async event => {
   event.preventDefault();
+  validateProjectFields();
   if (projectSending || !projectForm.reportValidity()) return;
   const values = Object.fromEntries([...new FormData(projectForm)].map(([key, value]) => [key, value.trim()]));
   const productName = values.product || document.body.dataset.product || 'KUBIK';
   const venueLabel = projectForm.elements.type.selectedOptions[0].textContent;
-  const requestValues = buildProjectRequest(values, venueLabel, productName);
+  const requestValues = {...values, venueLabel, product:productName};
   const controls = [...projectForm.elements];
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 45000);
+  const timeout = setTimeout(() => controller.abort(), 25000);
   projectSending = true;
   controls.forEach(control => { control.disabled = true; });
   projectForm.setAttribute('aria-busy', 'true');
@@ -53,21 +57,17 @@ projectForm.addEventListener('submit', async event => {
   projectStatus.textContent = 'Nous enregistrons votre demande…';
 
   try {
-    // URL-encoded fields avoid a cross-origin preflight. A readable confirmation
-    // from Apps Script is required: an opaque response never counts as success.
     const response = await fetch(projectEndpoint, {
       method: 'POST',
-      mode: 'cors',
-      credentials: 'omit',
-      redirect: 'follow',
-      body: new URLSearchParams(requestValues),
+      credentials: 'same-origin',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify(requestValues),
       signal: controller.signal
     });
-    if (!response.ok) throw new Error('Confirmation unavailable');
     const result = await response.json();
-    if (result.ok !== true) {
+    if (!response.ok || result.ok !== true) {
       projectStatus.dataset.state = 'error';
-      projectStatus.textContent = 'Votre demande n’a pas pu être enregistrée. Vos réponses sont conservées ; veuillez réessayer dans un instant.';
+      projectStatus.textContent = result.message || 'Votre demande n’a pas pu être enregistrée. Vos réponses sont conservées ; veuillez réessayer dans un instant.';
       return;
     }
 
