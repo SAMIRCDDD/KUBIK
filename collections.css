@@ -1,0 +1,108 @@
+.kubik-brand{display:inline-flex;align-items:center;gap:5px;flex-shrink:0;font-family:var(--font);font-size:32px;letter-spacing:-2px;font-weight:800;line-height:1;text-decoration:none}.brand-dot{width:7px;height:7px;background:var(--brand);align-self:flex-end;margin-bottom:4px;border-radius:1px}
+@media(max-width:700px){.kubik-brand{font-size:28px;letter-spacing:-1.5px}}
+/* KUBIK collections, December 2026. Shared components retain the existing form. */
+.collection-page{--brand:#f142aa;--pink:#f142aa;background:#070609;color:#f6f4f5;--nav-height:84px}
+.collection-page .header{position:sticky;top:0;z-index:50;height:var(--nav-height);background:#070609ed;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff1a;padding-inline:5.2%;gap:30px}
+.collection-page .desktop-nav{margin-left:auto;gap:28px;font-size:12px;letter-spacing:.3px}
+.collection-page .desktop-nav a[aria-current]{color:var(--pink)}
+.collection-page .header-cta{margin-left:0;background:#ffffff08;border:1px solid #f142aa60;color:#fff}
+.collection-page .header-cta:hover{background:#f142aa;color:#160713}
+.collection-page .mobile-nav{position:fixed;top:var(--nav-height);z-index:49;background:#0c080d;border-bottom:1px solid #ffffff26}
+.collection-page .section{scroll-margin-top:var(--nav-height)}
+.collection-page svg{width:20px;height:20px;flex-shrink:0}
+.collection-page .button{gap:20px}
+.collection-page .contact{background:#f142aa;color:#130911;scroll-margin-top:var(--nav-height)}
+.collection-page .contact .eyebrow{color:inherit}
+.collection-page .contact svg{width:20px}
+.collection-page .contact .button{white-space:normal;text-align:left}
+.collection-page .footer{background:#070609}
+.collection-page .footer-bottom{flex-wrap:wrap;gap:22px}
+.collection-page dialog{background:#100c12}
+.collection-page .product-signature{display:flex;align-items:center;gap:15px;line-height:1.2}
+.product-name{font-family:var(--font);font-weight:800;letter-spacing:.045em;font-size:clamp(23px,2.4vw,36px);color:#fff;white-space:nowrap}
+.by-kubik{font-size:11px;letter-spacing:.4px;white-space:nowrap;color:#c7c0c8}
+.collection-page .collection-hero{padding:42px 5.2% 48px;background:#000;position:relative}
+.collection-page .collection-hero>.product-signature{justify-content:center;margin-bottom:25px}
+.collection-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:4%;align-items:center;max-width:1540px;margin:auto}
+.collection-copy h1{font:700 clamp(72px,8.4vw,134px)/.9 var(--display);letter-spacing:-.025em;margin:20px 0 25px}
+.collection-copy>p:not(.eyebrow){font-size:16px;line-height:1.85;color:#bcb6c2;max-width:510px}
+.collection-copy .eyebrow{font-size:10px;letter-spacing:1.3px;color:var(--pink)}
+.collection-copy .button{margin-top:30px}
+.night-hero-visual{margin:0;height:min(65vw,640px);position:relative;display:flex;justify-content:center}
+.night-hero-visual img{height:100%;width:100%;object-fit:contain;mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 94%,transparent)}
+.collection-page .story-mark .product-name{font-size:clamp(30px,4vw,62px)}
+.collection-page .product-stage img{width:100%;height:auto}
+.collection-page .night-hero+.product{background:#000}
+/* Homepage: immediate product discovery. */
+.brand-intro{padding:64px 5.2% 45px;background:radial-gradient(ellipse at 87% 2%,#f142aa1d,transparent 58%)}
+.brand-intro .eyebrow{font-size:10px;letter-spacing:1.8px;color:#c9bdc8;margin-bottom:24px}
+.brand-intro h1{font:700 clamp(60px,7vw,112px)/.94 var(--display);letter-spacing:-.025em}
+.brand-intro-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-top:26px}
+.brand-intro-bottom p{font-size:14px;line-height:1.9;color:#bcb6c2}
+.text-link{display:inline-flex;align-items:center;gap:20px;font-size:12px;white-space:nowrap;border-bottom:1px solid #ffffff50;padding-bottom:8px}
+.text-link:hover{color:var(--pink)}
+.solutions-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0 5.2%}
+.solution-card{position:relative;isolation:isolate;overflow:hidden;border:1px solid #ffffff2d;border-radius:4px;min-height:475px;padding:34px 32px 26px;display:flex;flex-direction:column;background:#000;transition:border-color .25s}
+.solution-card:hover{border-color:var(--pink)}
+.solution-card>div{position:relative;z-index:2;pointer-events:none}
+.solution-card .eyebrow{font-size:8px;letter-spacing:1.15px;color:#bcb1bc;margin-bottom:20px}
+.solution-card .product-signature{margin-bottom:26px}
+.solution-card .product-name{font-size:27px}
+.solution-card h2{font:500 clamp(23px,2.5vw,36px)/1.18 var(--font);letter-spacing:-1px}
+.solution-card p:not(.eyebrow){font-size:12px;line-height:1.8;color:#ada4b0;margin-top:17px}
+.solution-card>img{position:absolute;right:-5%;bottom:52px;width:62%;height:72%;object-fit:contain;z-index:-1}
+.solution-card::after{content:'';position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,#000 6%,#000b 40%,transparent 77%);pointer-events:none}
+.solution-power{background:radial-gradient(ellipse at 100% 80%,#72335775,transparent 65%),#0a080c}
+.solution-power::after{background:linear-gradient(90deg,#0a080c 4%,#0a080cb0 37%,transparent 80%)}
+.solution-power>img{width:45%;height:61%;right:3%;bottom:64px;transform:rotate(5deg)}
+.solution-enter{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #ffffff30;padding-top:18px;margin-top:auto;font-size:12px;font-weight:600}
+.solution-enter svg{transition:transform .25s}.solution-card:hover .solution-enter svg{transform:translateX(4px)}
+.brand-service-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.brand-service-grid p{font-size:17px;line-height:1.85;color:#bbb1be;max-width:500px}
+.service-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.service-chips span{font-size:10px;border:1px solid #ffffff30;padding:8px 12px;border-radius:2px;color:#d6ccd9}
+/* POWERKUB uses the supplied brochure product photographs. */
+.power-universe .collection-hero{background:radial-gradient(ellipse at 85% 40%,#8a2f5f55,transparent 53%),#070609}
+.power-hero-visual{margin:15px 0 0;display:flex;flex-direction:column;align-items:center;position:relative;padding:15px 20px 0}
+.power-hero-visual img{width:100%;max-width:350px;height:470px;object-fit:contain;filter:drop-shadow(0 22px 35px #0008)}
+.power-hero-visual figcaption{font-size:9px;letter-spacing:.8px;color:#c7b6c8;text-align:center;margin-top:24px}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);margin:44px auto 0;border-top:1px solid #ffffff2a;padding-top:24px;max-width:1540px;gap:24px}
+.hero-facts span{display:flex;align-items:baseline;gap:12px;font-size:11px;color:#bcb1bf}.hero-facts b{font-size:20px;color:#fff;font-weight:600}
+.power-universe .concept-top h2{font-size:clamp(48px,5.4vw,80px)}
+.power-universe .section{border-bottom:1px solid #ffffff12}
+.power-universe .benefits article{background:#0d0a10}
+.power-how{background:#0e0a10}
+.power-how>h2{font-size:clamp(65px,8vw,112px);line-height:.95;margin-bottom:40px}
+.rental-terms{display:grid;grid-template-columns:1fr 1fr;margin-top:42px;border:1px solid #f142aa40;background:#f142aa08;padding:30px 35px;gap:35px}
+.rental-terms>div{display:flex;align-items:center;gap:24px}.rental-terms strong{font:600 64px/1 var(--display);white-space:nowrap;color:var(--pink)}.rental-terms span{font-size:13px;line-height:1.8;color:#c8becb}
+.formats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:55px;align-items:end}
+.formats-grid figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:30px;padding:28px 18px;background:radial-gradient(ellipse at 50% 70%,#f142aa18,transparent 60%)}
+.formats-grid img{width:100%;height:350px;object-fit:contain}
+.formats-grid figure:first-child img{padding:70px 20px 0}.formats-grid figure:nth-child(2) img{padding:30px 10px 0}
+.formats-grid figcaption{border-top:1px solid #ffffff20;padding-top:20px;width:100%;text-align:center}.formats-grid h3{font-size:18px}.formats-grid p{font-size:12px;line-height:1.8;color:#aca2b0;margin-top:5px}
+.power-economics{background:#f142aa0c}
+.economics-grid{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.economics-grid article+article{border-left:1px solid #ffffff25;padding-left:14%}
+.economics-grid strong{font:600 clamp(90px,12vw,170px)/1 var(--display);color:var(--pink)}
+.economics-grid h3{font-size:21px;margin:20px 0 12px;font-weight:600}
+.economics-grid p{font-size:15px;line-height:1.8;max-width:400px;color:#bcb1bf}
+.economics-note{font-size:12px;margin-top:40px;padding-top:25px;border-top:1px solid #ffffff20;color:#bcb1bf}
+@media(min-width:1700px){.brand-intro,.collection-page .collection-hero,.collection-page .section,.collection-page .header{padding-inline:max(5.2%,calc((100vw - 1540px)/2))}.solutions-grid{max-width:1540px;margin-inline:auto}}
+@media(max-width:1050px){.collection-page .header{gap:20px}.collection-page .desktop-nav{gap:20px}.solution-card{padding:28px 24px;min-height:440px}.solution-card .product-signature{gap:9px}.solution-card .product-name{font-size:23px}.solution-card .by-kubik{font-size:9px}.hero-facts span{display:block}.hero-facts b{display:block;margin-bottom:5px}.power-hero-visual img{height:390px}.collection-copy h1{font-size:9vw}.collection-copy>p:not(.eyebrow){font-size:14px}.formats-grid{gap:10px}.formats-grid img{height:280px}.rental-terms{padding:25px;gap:25px}.rental-terms>div{gap:16px}}
+@media(max-width:700px){
+ .collection-page{--nav-height:72px}
+ .collection-page .header{height:72px;padding-inline:6%;gap:14px}.collection-page .header-cta{display:inline-flex;margin-left:auto;padding:9px 13px;min-height:42px;font-size:11px}.collection-page .desktop-nav{display:none}.collection-page .menu-toggle{display:flex;flex-shrink:0;width:38px;height:40px}
+ .collection-page .collection-hero{padding:28px 6% 35px}.collection-page .collection-hero>.product-signature{margin-bottom:35px}.product-name{font-size:25px}.by-kubik{font-size:10px}
+ .collection-hero-grid{grid-template-columns:1fr;gap:18px}.collection-copy h1{font-size:clamp(62px,17vw,95px);margin-top:15px}.collection-copy>p:not(.eyebrow){font-size:14px;line-height:1.8}.collection-copy .button{margin-top:23px}
+ .night-hero-visual{height:400px;max-height:105vw;margin-top:0}.night-hero-visual img{object-position:center}
+ .brand-intro{padding:42px 6% 30px}.brand-intro .eyebrow{font-size:8px;letter-spacing:1px;margin-bottom:20px}.brand-intro h1{font-size:clamp(48px,12vw,76px)}.brand-intro-bottom{display:block;margin-top:20px}.brand-intro-bottom p{font-size:13px}.brand-intro-bottom br{display:none}.brand-intro-bottom .text-link{margin-top:20px}
+ .solutions-grid{grid-template-columns:1fr;margin:0 6%;gap:20px}.solution-card{min-height:395px;padding:25px 22px}.solution-card .eyebrow{font-size:7px;letter-spacing:.7px;margin-bottom:17px}.solution-card .product-name{font-size:24px}.solution-card .product-signature{margin-bottom:22px}.solution-card h2{font-size:28px;letter-spacing:-.7px}.solution-card p:not(.eyebrow){font-size:11px}.solution-card>img{height:68%;width:62%;right:-6%;bottom:46px}.solution-power>img{width:43%;height:58%;right:2%;bottom:64px}.solution-enter{font-size:11px}
+ .brand-service-grid{grid-template-columns:1fr;gap:25px}.brand-service-grid p{font-size:15px}.collection-page .section{padding:60px 6%}.collection-page .section-label{font-size:8px;gap:20px}.collection-page .section-label>span:last-child{text-align:right;max-width:46%}.collection-page .contact{padding:42px 6%}.collection-page .contact h2{font-size:15vw}.collection-page .contact .button{font-size:12px;gap:15px}
+ .power-hero-visual{padding:5px 15px 0;margin-top:15px}.power-hero-visual img{height:340px;max-width:270px}.power-hero-visual figcaption{font-size:8px;margin-top:16px}
+ .hero-facts{grid-template-columns:1fr;gap:14px;margin-top:30px;padding-top:24px}.hero-facts span{display:flex;align-items:baseline;gap:12px}.hero-facts b{margin:0;font-size:18px}
+ .power-universe .concept-top h2{font-size:46px}.power-how>h2{font-size:64px;margin-bottom:30px}.power-universe .concept-lead{font-size:18px}
+ .rental-terms{grid-template-columns:1fr;padding:25px;gap:25px}.rental-terms>div+div{border-top:1px solid #ffffff20;padding-top:25px}.rental-terms strong{font-size:54px}.rental-terms span{font-size:12px}
+ .formats-grid{grid-template-columns:1fr;gap:22px;margin-top:30px}.formats-grid figure{padding:25px 20px;gap:20px}.formats-grid img{height:300px;max-width:250px}.formats-grid figure:first-child img,.formats-grid figure:nth-child(2) img{padding:0}.formats-grid figure:last-child img{height:370px}
+ .economics-grid{grid-template-columns:1fr;gap:35px}.economics-grid article+article{border-left:0;border-top:1px solid #ffffff25;padding:35px 0 0}.economics-grid strong{font-size:115px}.economics-grid h3{font-size:20px;margin-top:15px}.economics-grid p{font-size:14px}
+ .collection-page .story-mark .product-name{font-size:34px}.collection-page .footer-bottom{gap:18px;font-size:10px}.collection-page .project-dialog{padding:40px 22px}.collection-page .form-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.solution-card,.solution-enter svg{transition:none}}

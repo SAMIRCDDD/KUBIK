@@ -31,7 +31,7 @@ let downloadUrl;
 // Keep the existing Apps Script schema: hotel categories use its accepted
 // 'Autre lieu' value; their readable label and product are preserved in Message.
 function buildProjectRequest(values, venueLabel, productName) {
-  const {phone, ...requestValues} = values;
+  const {phone, product, ...requestValues} = values;
   requestValues.message = [`Univers : ${productName}`, `Type de lieu : ${venueLabel}`, phone ? `Téléphone : ${phone}` : '', values.message].filter(Boolean).join('\n\n');
   return requestValues;
 }
@@ -39,6 +39,7 @@ projectForm.addEventListener('submit', async event => {
   event.preventDefault();
   if (projectSending || !projectForm.reportValidity()) return;
   const values = Object.fromEntries([...new FormData(projectForm)].map(([key, value]) => [key, value.trim()]));
+  const productName = values.product || document.body.dataset.product || 'KUBIK';
   const venueLabel = projectForm.elements.type.selectedOptions[0].textContent;
   const requestValues = buildProjectRequest(values, venueLabel, productName);
   const controls = [...projectForm.elements];

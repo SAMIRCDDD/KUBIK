@@ -1,25 +1,38 @@
-# KUBIK — Site complet
+# KUBIK — NIGHTKUB & POWERKUB
 
-Version du 9 octobre 2026, prête à déposer dans un nouveau dépôt GitHub.
+Site officiel : https://kubikgroup.fr
+Dépôt : https://github.com/SAMIRCDDD/KUBIK
 
-## Contenu
+## Pages actives
 
-- `index.html` : choix de l’univers.
-- `nightbox.html` : NIGHTBOX by KUBIK.
-- `hotels.html` : KUBOX by KUBIK.
-- Styles, scripts, polices, photos et vidéos nécessaires inclus.
-- `vercel.json` : configuration du site statique incluse.
+- `index.html` : présentation de KUBIK et découverte des deux solutions.
+- `nightkub.html` : produit NIGHTKUB, nouveau nom de l’offre pour les lieux de nuit.
+- `powerkub.html` : location de batteries POWERKUB, informations et visuels issus de la plaquette fournie.
+- `collections.css` : identité et mise en page des collections.
+- `styles.css` : composants de base et formulaire existants.
+- `app.js` : menus, fenêtres de contact et formulaire Google Sheets.
 
-## Dépôt GitHub
+## Publication
 
-Déposer tout le contenu de ce dossier à la racine du nouveau dépôt : `index.html` et `vercel.json` doivent y être directement visibles, sans dossier supplémentaire au-dessus.
+Vercel est relié à la branche `main`. Le build `node build.mjs` copie une liste explicite de fichiers publics dans `dist`. Ne pas publier la racine du dépôt comme site statique : elle contient les archives.
 
-Importer ensuite ce dépôt dans Vercel et y associer le nouveau domaine. Aucun domaine de production n’est imposé dans les liens internes du site.
+URLs publiques : `/`, `/nightkub`, `/powerkub`.
+Les anciennes URL `/nightbox` et `/nightbox.html` redirigent vers `/nightkub`.
+Les anciennes URL hôtels renvoient temporairement à l’accueil. KUBOX et les anciens médias sont conservés dans `archive/2026-10`, hors du dossier publié.
 
-## Connexions existantes
+La vidéo sous l’ancien nom est remplacée par une image NIGHTKUB portant le nouveau nom. La vidéo originale est conservée dans les archives.
 
-Email : contact@kubikgroup.fr
-Téléphone : +33 7 59 55 68 67
-Le lien WhatsApp Business et le formulaire Google Sheets existants sont conservés. Le nouveau site utilisera donc le même Google Sheet.
+## Contact et formulaire
+
+contact@kubikgroup.fr · +33 7 59 55 68 67
+Le lien WhatsApp Business et le Google Apps Script existants sont conservés. Le formulaire d’accueil propose la solution ; les formulaires produits la pré-sélectionnent. Le champ Message du Google Sheet contient NIGHTKUB ou POWERKUB et le type de lieu, sans changer le schéma du backend.
+
+## Validation — 6 décembre 2026
+
+- Build statique, références locales et ancres vérifiés.
+- Contrôle visuel ordinateur et mobile (390 px et 320 px).
+- Menus, formulaires, fermeture des fenêtres et FAQ vérifiés.
+- Schéma du formulaire vérifié localement sans envoyer de fausse demande au Google Sheet.
+- Médias sous l’ancien nom exclus de la publication.
 
 Les mentions légales restent à compléter avec les informations de l’entreprise.
